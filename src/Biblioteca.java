@@ -39,4 +39,9 @@ public class Biblioteca {
         }
         System.out.println("Libro no encontrado: " + titulo);
     }
+
+
+    public void devolverLibro(String titulo) {
+        System.out.println("Libro devuelto correctamente: " + titulo);
+    }
 }
