@@ -5,5 +5,8 @@ public class Main {
 
         Biblioteca bib = new Biblioteca();
 
+        bib.agregarLibro(new Libro("El Quijote", "Cervantes"));
+        bib.agregarLibro(new Libro("1984", "Orwell"));
+
     }
 }

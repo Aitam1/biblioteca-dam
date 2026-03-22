@@ -10,4 +10,10 @@ public class Biblioteca {
     public Biblioteca() {
         libros = new LinkedList<>();
     }
+
+
+    public void agregarLibro(Libro libro) {
+        libros.add(libro);
+        System.out.println("Libro añadido: " + libro.getTitulo());
+    }
 }
