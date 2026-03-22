@@ -16,4 +16,10 @@ public class Biblioteca {
         libros.add(libro);
         System.out.println("Libro añadido: " + libro.getTitulo());
     }
+
+    public void mostrarLibros() {
+        for (Libro libro : libros) {
+            System.out.println(libro.getTitulo() + " - " + libro.getAutor());
+        }
+    }
 }

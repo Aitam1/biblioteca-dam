@@ -8,5 +8,7 @@ public class Main {
         bib.agregarLibro(new Libro("El Quijote", "Cervantes"));
         bib.agregarLibro(new Libro("1984", "Orwell"));
 
+        bib.mostrarLibros();
+
     }
 }
