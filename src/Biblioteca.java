@@ -28,4 +28,15 @@ public class Biblioteca {
         }
         System.out.println("=============================");
     }
+
+
+    public void prestarLibro(String titulo) {
+        for (Libro libro : libros) {
+            if (libro.getTitulo().equals(titulo)) {
+                System.out.println("Libro prestado: " + titulo);
+                return;
+            }
+        }
+        System.out.println("Libro no encontrado: " + titulo);
+    }
 }
