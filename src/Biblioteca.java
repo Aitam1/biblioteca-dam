@@ -18,8 +18,14 @@ public class Biblioteca {
     }
 
     public void mostrarLibros() {
+        System.out.println("=============================");
+        System.out.println("   Catálogo de la Biblioteca  ");
+        System.out.println("=============================");
+        int i = 1;
         for (Libro libro : libros) {
-            System.out.println(libro.getTitulo() + " - " + libro.getAutor());
+            System.out.println(i + ". " + libro.getTitulo() + " | Autor: " + libro.getAutor());
+            i++;
         }
+        System.out.println("=============================");
     }
 }
